@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Tower Rush</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="card">
+            <div class="status-bar">
+                <span class="accent-cyan">● 이번 달 혜택 진행 중</span>
+                <span><i class="fas fa-clock"></i> 504:48:09</span>
+            </div>
+            
+            <h1 class="title">
+                <span class="accent-yellow">타워</span> <span class="accent-cyan">러쉬</span><br>
+                여기서 <span class="accent-yellow">바로</span> 시작
+            </h1>
+            <p class="subtitle">헷갈릴 필요 없음 👇<br>한 번 누르고 → 가입 → 코드 입력 끝.</p>
+
+            <div class="steps-container">
+                <div class="step">
+                    <b class="step-label">STEP 1</b>
+                    <p>아래 <span class="accent-yellow">플레이</span></p>
+                </div>
+                <div class="step">
+                    <b class="step-label">STEP 2</b>
+                    <p><span class="accent-cyan">가입</span> 30초</p>
+                </div>
+                <div class="step">
+                    <b class="step-label">STEP 3</b>
+                    <p>코드 <span class="accent-yellow">TOWERQ</span></p>
+                </div>
+            </div>
+        </div>
+
+        
+
+        <div class="card">
+            <div class="promo-header">🎁 첫 입금 500% 보너스</div>
+            <p class="promo-desc">프로모션 코드 입력 시 적용됩니다</p>
+            
+            <div class="code-box">
+                <div class="code-field" id="promo-code">TOWERQ</div>
+                <button class="copy-btn" onclick="copyCode()">코드 복사</button>
+            </div>
+            <div class="check-info">
+                <i class="fas fa-check-square"></i> 복사 → 가입할 때 "프로모션 코드"에 붙여넣기
+            </div>
+        </div>
+        <div class="accordion-container">
+    <div class="accordion-header" onclick="toggleAccordion()">
+        <span>📌 30초 가입 방법 (사진 포함)</span>
+        <i class="fas fa-chevron-down arrow-icon"></i>
+    </div>
+    <div class="accordion-content" id="accordionContent">
+        <div class="content-padding">
+            <ol class="guide-list">
+                <li>플레이 누르고 사이트로 이동</li>
+                <li>가입 → 전화번호/이메일 입력</li>
+                <li>프로모션 코드에 <b>TOWERQ</b> 입력</li>
+                <li>등록 완료 → 바로 플레이</li>
+            </ol>
+
+            <div class="image-slider">
+                <div class="slider-track">
+                    <img src="image1.jpg" alt="Step 1"> <img src="image2.jpg" alt="Step 2">
+                </div>
+            </div>
+            
+            <p class="guide-footer">💡 위 사진 그대로만 따라 하면 됩니다.</p>
+        </div>
+    </div>
+</div>
+
+        <a href="https://1wjuzi.life/casino/list?open=register&p=lfv5" class="main-button inline-btn pulse">
+            🚀 지금 플레이하기
+        </a>
+
+        <div class="small-text">
+            인스타에서 안 열리면: 오른쪽 위 --- → 브라우저에서 열기<br>
+            본 페이지는 게임 안내용입니다. 조건은 사이트에서 확인하세요.
+        </div>
+    </div>
+
+    <div class="sticky-footer">
+        <a href="https://1wjuzi.life/casino/list?open=register&p=lfv5" class="main-button bottom-btn">
+            ▶ 바로 시작 (원탭)
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
